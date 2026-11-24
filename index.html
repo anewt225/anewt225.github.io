@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Newton</title>
+<meta name="description" content="Strategy and operations for hospitality technology, and AI enablement. Seven years running restaurant floors, four in consulting, now building with AI agents and checking their work.">
+<style>
+  :root {
+    --bg: #faf8f5; --surface: #ffffff; --ink: #1d1b19; --muted: #5d5853;
+    --line: #e4dfd8; --accent: #a4561f; --accent-soft: #f5e9df;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161412; --surface: #201d1a; --ink: #f1ece6; --muted: #b3aaa0;
+      --line: #36312c; --accent: #e39a62; --accent-soft: #2e241c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 16px 72px; }
+  a { color: var(--accent); }
+  h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .lede { font-size: 1.2rem; color: var(--ink); margin: 0 0 12px; max-width: 42em; }
+  .sub { color: var(--muted); margin: 0 0 20px; max-width: 42em; }
+  .links { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 48px; }
+  .btn {
+    display: inline-block; padding: 9px 16px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--line); color: var(--ink); background: var(--surface); font-weight: 600; font-size: 0.95rem;
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 48px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+    display: flex; flex-direction: column;
+  }
+  .tag { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; }
+  .card h3 { margin: 6px 0 8px; font-size: 1.15rem; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.97rem; }
+  .card .num { color: var(--ink); font-weight: 650; }
+  .card .go { margin-top: auto; font-size: 0.95rem; }
+  figure { margin: 0; }
+  figure img { width: 100%; height: auto; border-radius: 14px; display: block; border: 1px solid var(--line); }
+  figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }
+  ol.method { padding-left: 1.2em; margin: 0; }
+  ol.method li { margin-bottom: 8px; }
+  ol.method b { color: var(--ink); }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 24px; }
+  .skills div { border-top: 2px solid var(--accent-soft); padding-top: 8px; }
+  .skills b { display: block; }
+  .skills span { color: var(--muted); font-size: 0.93rem; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Alex Newton</h1>
+    <p class="lede">Strategy &amp; operations for hospitality technology, and AI enablement.</p>
+    <p class="sub">I spent seven years on restaurant floors, from server to training manager, then four years as a consultant on data strategy, measurement and delivery. Now I work where those meet: running operations in hospitality tech, and helping teams put AI to work without lowering the bar.</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/anewt">LinkedIn</a>
+      <a class="btn" href="https://github.com/anewt225">GitHub</a>
+    </div>
+  </header>
+
+  <h2>Selected work</h2>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">Restaurant tech</span>
+      <h3>Tab</h3>
+      <p>Split a restaurant check from a photo of the receipt. Claude itemizes it, everyone taps what they had, and tax and tip split in proportion, so the $8 salad doesn't pay half the steak's tax.</p>
+      <a class="go" href="https://github.com/anewt225/tab-replica">Repo →</a>
+    </article>
+    <article class="card">
+      <span class="tag">Operations + AI</span>
+      <h3>AI rig</h3>
+      <p>How I run my week on Claude, Python and Notion: three workflows documented down to trigger, inputs, outputs and steps. Includes a multi-unit franchise operations proposal (client anonymized).</p>
+      <a class="go" href="https://anewt225.github.io/ai-rig/">Site →</a>
+    </article>
+    <article class="card">
+      <span class="tag">Directing an AI agent</span>
+      <h3>Panorama automation</h3>
+      <p><span class="num">2,394 photo files</span> time-corrected and geotagged, <span class="num">35 of 38</span> panoramas delivered, and <span class="num">2 agent defects</span> caught before anything shipped. The agent wrote the code; scoping, quality calls and verification were mine.</p>
+      <a class="go" href="https://github.com/anewt225/panorama-automation">Case study →</a>
+    </article>
+    <article class="card">
+      <span class="tag">AI enablement</span>
+      <h3>Job Search Assistant</h3>
+      <p>Eight modular AI skills that cover a job search from targeting to negotiation, with a setup wizard and tracker templates. Runs in Claude, ChatGPT, Gemini and other apps that read Agent Skills.</p>
+      <a class="go" href="https://anewt225.github.io/job-search-assistant/">Site →</a>
+    </article>
+  </div>
+
+  <h2>How I work with AI</h2>
+  <ol class="method">
+    <li><b>Write the constraints down first.</b> What "done" means, what must never change, how we'll check it.</li>
+    <li><b>Hand the mechanics to the agent.</b> Code, batch jobs, first drafts.</li>
+    <li><b>Measure before running at scale.</b> A small check on real data beats a big run on a guess.</li>
+    <li><b>Verify against ground truth, and overrule it when it's wrong.</b> Confident output isn't correct output.</li>
+  </ol>
+
+  <h2>From the panorama project</h2>
+  <figure>
+    <img src="img/panoramas.jpg" width="1600" height="1256" loading="lazy" alt="Eight stitched panoramas: a Norwegian fjord, the Grote Kerk in Haarlem, two mirror-still lakes at Voss, Bergen from Mount Fløyen, the Royal Palace and Vigeland Park in Oslo, and the Bryggen waterfront in Bergen">
+    <figcaption>Panoramas developed from raw frames, with the projection picked for each scene from its measured field of view.</figcaption>
+  </figure>
+
+  <h2>What I do</h2>
+  <div class="skills">
+    <div><b>Strategy &amp; operations</b><span>Process mapping, KPI and scorecard design, build vs buy, pilots and rollouts, training and SOPs</span></div>
+    <div><b>Data &amp; analytics</b><span>Measurement and evaluation design, data governance, Python, SQL, dashboards</span></div>
+    <div><b>AI enablement</b><span>Claude Code, custom skills and plugins, MCP servers, reviewing and verifying agent output</span></div>
+    <div><b>Hospitality</b><span>Restaurant operations and training management, POS and labor systems</span></div>
+  </div>
+
+  <footer>Philadelphia, PA · Built as one static HTML file, no framework.</footer>
+</main>
+</body>
+</html>
