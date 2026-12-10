@@ -5,56 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alex Newton</title>
 <meta name="description" content="Strategy and operations for hospitality technology, and AI enablement. Seven years running restaurant floors, four in consulting, now building with AI agents and checking their work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Hanken+Grotesk:wght@400;600&display=swap">
 <style>
+  /* Colours, type and shape from the Akwaaba Advisory brand kit (Narrow-Strip Ledger), tokens/tokens.css. */
   :root {
-    --bg: #faf8f5; --surface: #ffffff; --ink: #1d1b19; --muted: #5d5853;
-    --line: #e4dfd8; --accent: #a4561f; --accent-soft: #f5e9df;
+    color-scheme: light;
+    --ground: #EEF0EA; --raised: #F8F9F5; --ink: #1C1A17; --muted: #4A4B44;
+    --hair: #C9CEC3; --ember: #C4561B; --ember-deep: #C0541A; --green: #1F4A3A;
+    --gold: #E8A317; --on-action: #FFFFFF; --focus: #C0541A;
+    --display: "Bricolage Grotesque", "Arial Narrow", sans-serif;
+    --body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #161412; --surface: #201d1a; --ink: #f1ece6; --muted: #b3aaa0;
-      --line: #36312c; --accent: #e39a62; --accent-soft: #2e241c;
+      color-scheme: dark;
+      --ground: #131B17; --raised: #1B2621; --ink: #EEF0EA; --muted: #B7BEB3;
+      --hair: #34443B; --ember: #E26E30; --green: #8FBFA8; --focus: #E8A317;
     }
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    margin: 0; background: var(--ground); color: var(--ink);
+    font: 400 17px/1.55 var(--body);
   }
-  main { max-width: 860px; margin: 0 auto; padding: 56px 16px 72px; }
-  a { color: var(--accent); }
-  h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
-  .lede { font-size: 1.2rem; color: var(--ink); margin: 0 0 12px; max-width: 42em; }
-  .sub { color: var(--muted); margin: 0 0 20px; max-width: 42em; }
-  .links { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 48px; }
+  main { max-width: 860px; margin: 0 auto; padding: 64px 16px 96px; }
+  a { color: var(--green); text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  h1 {
+    font: 700 48px/1.06 var(--display); letter-spacing: -0.025em; margin: 0 0 16px;
+    padding-bottom: 16px; border-bottom: 4px solid var(--ember); display: inline-block;
+  }
+  .lede { font-size: 20px; line-height: 1.55; color: var(--ink); margin: 0 0 12px; max-width: 42em; }
+  .sub { color: var(--muted); margin: 0 0 24px; max-width: 42em; }
+  .links { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 64px; }
   .btn {
-    display: inline-block; padding: 9px 16px; border-radius: 999px; text-decoration: none;
-    border: 1px solid var(--line); color: var(--ink); background: var(--surface); font-weight: 600; font-size: 0.95rem;
+    display: inline-block; padding: 10px 18px; border-radius: 2px; text-decoration: none;
+    border: 1px solid var(--hair); color: var(--ink); background: var(--raised); font-weight: 600; font-size: 0.95rem;
+    transition: background-color 160ms ease-out, color 160ms ease-out, transform 160ms ease-out;
   }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-  h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 48px 0 16px; }
+  .btn.primary { background: var(--ember-deep); border-color: var(--ember-deep); color: var(--on-action); }
+  .btn:hover { background: var(--gold); border-color: var(--gold); color: #1C1A17; transform: translateY(-2px); }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+  h2 {
+    font: 600 14px/1.5 var(--body); text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--green); margin: 64px 0 16px;
+  }
   .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
   .card {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+    background: var(--raised); border: 1px solid var(--hair); border-radius: 2px; padding: 24px;
     display: flex; flex-direction: column;
   }
-  .tag { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; }
-  .card h3 { margin: 6px 0 8px; font-size: 1.15rem; }
+  .tag { font-size: 0.75rem; font-weight: 600; color: var(--green); text-transform: uppercase; letter-spacing: 0.08em; }
+  .card h3 { margin: 8px 0 8px; font: 700 24px/1.15 var(--display); letter-spacing: -0.015em; }
   .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.97rem; }
-  .card .num { color: var(--ink); font-weight: 650; }
-  .card .go { margin-top: auto; font-size: 0.95rem; }
+  .card .num { color: var(--ink); font-weight: 600; }
+  .card .go { margin-top: auto; font-size: 0.95rem; font-weight: 600; }
   figure { margin: 0; }
-  figure img { width: 100%; height: auto; border-radius: 14px; display: block; border: 1px solid var(--line); }
-  figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }
+  figure img { width: 100%; height: auto; border-radius: 2px; display: block; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; padding-top: 8px; border-top: 2px solid var(--ember); }
   ol.method { padding-left: 1.2em; margin: 0; }
   ol.method li { margin-bottom: 8px; }
+  ol.method li::marker { color: var(--ember); font-weight: 700; }
   ol.method b { color: var(--ink); }
-  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 24px; }
-  .skills div { border-top: 2px solid var(--accent-soft); padding-top: 8px; }
-  .skills b { display: block; }
+  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 32px; }
+  @media (max-width: 640px) { .skills { grid-template-columns: 1fr; } }
+  .skills div { border-top: 2px solid var(--green); padding-top: 8px; }
+  .skills b { display: block; font-weight: 600; }
   .skills span { color: var(--muted); font-size: 0.93rem; }
-  footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer { margin-top: 64px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--hair); padding-top: 16px; }
 </style>
 </head>
 <body>
